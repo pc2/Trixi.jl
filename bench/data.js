@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796492195592,
+  "lastUpdate": 1796492212526,
   "repoUrl": "https://github.com/pc2/Trixi.jl",
   "entries": {
     "MPI 1.10 PID": [
@@ -243,6 +243,58 @@ window.BENCHMARK_DATA = {
           {
             "name": "euler_source_terms/threads=96",
             "value": 2.1096448283937935e-7,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "committer": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "id": "36f0a31cab9bc5e3ded5f100e42dee4c730629c7",
+          "message": "update hpc-cb-workflow and drop efficiency as primary metric",
+          "timestamp": "2026-12-04T16:21:22Z",
+          "url": "https://github.com/pc2/Trixi.jl/commit/36f0a31cab9bc5e3ded5f100e42dee4c730629c7"
+        },
+        "date": 1796492212491,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "euler_source_terms/threads=1",
+            "value": 5.492729952494303e-8,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=192",
+            "value": 3.276433224350839e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=24",
+            "value": 1.5435789648310014e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=48",
+            "value": 1.6242252029160322e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=8",
+            "value": 1.454521393903597e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=96",
+            "value": 2.100576522956376e-7,
             "unit": "s"
           }
         ]
