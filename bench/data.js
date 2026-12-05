@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796473325350,
+  "lastUpdate": 1796473347012,
   "repoUrl": "https://github.com/pc2/Trixi.jl",
   "entries": {
     "MPI 1.10 PID": [
@@ -154,6 +154,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "euler_source_terms/threads=96",
             "value": 2.1096448283937935e-7,
+            "unit": "s"
+          }
+        ]
+      }
+    ],
+    "Threads 1.13 PID": [
+      {
+        "commit": {
+          "author": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "committer": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "id": "36f0a31cab9bc5e3ded5f100e42dee4c730629c7",
+          "message": "update hpc-cb-workflow and drop efficiency as primary metric",
+          "timestamp": "2026-12-04T16:21:22Z",
+          "url": "https://github.com/pc2/Trixi.jl/commit/36f0a31cab9bc5e3ded5f100e42dee4c730629c7"
+        },
+        "date": 1796473347001,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "euler_source_terms/threads=1",
+            "value": 5.78366785621643e-8,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=192",
+            "value": 3.3073104792460177e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=24",
+            "value": 2.343610575643594e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=48",
+            "value": 2.1794793754488112e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=8",
+            "value": 2.0424794030977987e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=96",
+            "value": 2.5812306334256345e-7,
             "unit": "s"
           }
         ]
