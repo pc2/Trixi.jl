@@ -18,5 +18,10 @@
     "verdict": "success",
     "summary": "Benchmark suite Threads 1.13 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/threads=1 | 5.78366785621643e-08 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/threads=192 | 3.3073104792460177e-07 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/threads=24 | 2.343610575643594e-07 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/threads=48 | 2.1794793754488112e-07 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/threads=8 | 2.0424794030977987e-07 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/threads=96 | 2.5812306334256345e-07 | unavailable | s | unavailable | no baseline |\n\nBaseline commit none, initial measurement.\n\nMeasured commit 36f0a31cab9bc5e3ded5f100e42dee4c730629c7, benchmark result success.\n\nWarning threshold 130%, failure threshold 200%.\n",
     "warnings": 0
+  },
+  "10376/167899/MPI 1.10 PID": {
+    "verdict": "success",
+    "summary": "Benchmark suite MPI 1.10 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/ranks=24 | 1.5193851702817114e-07 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/ranks=48 | 1.4482744269737834e-07 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/ranks=8 | 1.481922273170291e-07 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/ranks=96 | 1.3477495823763871e-07 | unavailable | s | unavailable | no baseline |\n\nBaseline commit none, initial measurement.\n\nMeasured commit 36f0a31cab9bc5e3ded5f100e42dee4c730629c7, benchmark result success.\n\nWarning threshold 130%, failure threshold 200%.\n",
+    "warnings": 0
   }
 }
