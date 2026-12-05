@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796492173844,
+  "lastUpdate": 1796492195592,
   "repoUrl": "https://github.com/pc2/Trixi.jl",
   "entries": {
     "MPI 1.10 PID": [
@@ -147,6 +147,53 @@ window.BENCHMARK_DATA = {
           {
             "name": "euler_source_terms/ranks=96",
             "value": 1.4313380614240318e-7,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "committer": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "id": "36f0a31cab9bc5e3ded5f100e42dee4c730629c7",
+          "message": "update hpc-cb-workflow and drop efficiency as primary metric",
+          "timestamp": "2026-12-04T16:21:22Z",
+          "url": "https://github.com/pc2/Trixi.jl/commit/36f0a31cab9bc5e3ded5f100e42dee4c730629c7"
+        },
+        "date": 1796492195584,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "euler_source_terms/ranks=192",
+            "value": 1.1446926706462779e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=24",
+            "value": 1.5347815429448458e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=48",
+            "value": 1.4458919709962846e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=8",
+            "value": 1.4854783662210298e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=96",
+            "value": 1.3639264468513014e-7,
             "unit": "s"
           }
         ]
