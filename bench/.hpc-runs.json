@@ -38,5 +38,10 @@
     "verdict": "success",
     "summary": "Benchmark suite Threads 1.13 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/threads=1 | 5.67167160352071e-08 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/threads=192 | 3.3140632435081975e-07 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/threads=24 | 2.352141779030583e-07 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/threads=48 | 2.1886217446059882e-07 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/threads=8 | 2.025131625258078e-07 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/threads=96 | 2.5414702538505826e-07 | unavailable | s | unavailable | no baseline |\n\nBaseline commit none, initial measurement.\n\nMeasured commit 36f0a31cab9bc5e3ded5f100e42dee4c730629c7, benchmark result success.\n\nWarning threshold 130%, failure threshold 200%.\n",
     "warnings": 0
+  },
+  "10376/168317/MPI 1.10 PID": {
+    "verdict": "success",
+    "summary": "Benchmark suite MPI 1.10 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/ranks=192 | 9.024845366574201e-08 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/ranks=24 | 1.5209075822357096e-07 | 1.5193851702817114e-07 | s | 1.001 | ok |\n| euler_source_terms/ranks=384 | 1.3507451657837543e-07 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/ranks=48 | 1.4591289606405206e-07 | 1.4482744269737834e-07 | s | 1.007 | ok |\n| euler_source_terms/ranks=8 | 1.489862742506613e-07 | 1.481922273170291e-07 | s | 1.005 | ok |\n| euler_source_terms/ranks=96 | 1.3491278668630395e-07 | 1.3477495823763871e-07 | s | 1.001 | ok |\n\nBaseline commit 36f0a31cab9bc5e3ded5f100e42dee4c730629c7.\n\nMeasured commit d1353601b6d38d47f4d9ce67f48020f2ae644400, benchmark result success.\n\nWarning threshold 130%, failure threshold 200%.\n",
+    "warnings": 0
   }
 }
