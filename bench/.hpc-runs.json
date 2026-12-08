@@ -43,5 +43,10 @@
     "verdict": "success",
     "summary": "Benchmark suite MPI 1.10 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/ranks=192 | 9.024845366574201e-08 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/ranks=24 | 1.5209075822357096e-07 | 1.5193851702817114e-07 | s | 1.001 | ok |\n| euler_source_terms/ranks=384 | 1.3507451657837543e-07 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/ranks=48 | 1.4591289606405206e-07 | 1.4482744269737834e-07 | s | 1.007 | ok |\n| euler_source_terms/ranks=8 | 1.489862742506613e-07 | 1.481922273170291e-07 | s | 1.005 | ok |\n| euler_source_terms/ranks=96 | 1.3491278668630395e-07 | 1.3477495823763871e-07 | s | 1.001 | ok |\n\nBaseline commit 36f0a31cab9bc5e3ded5f100e42dee4c730629c7.\n\nMeasured commit d1353601b6d38d47f4d9ce67f48020f2ae644400, benchmark result success.\n\nWarning threshold 130%, failure threshold 200%.\n",
     "warnings": 0
+  },
+  "10376/168317/MPI 1.13 PID": {
+    "verdict": "success",
+    "summary": "Benchmark suite MPI 1.13 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/ranks=192 | 8.671915292622876e-08 | 1.1446926706462779e-07 | s | 0.758 | ok |\n| euler_source_terms/ranks=24 | 1.536318602619221e-07 | 1.5347815429448458e-07 | s | 1.001 | ok |\n| euler_source_terms/ranks=384 | 9.11693633030845e-08 | unavailable | s | unavailable | no baseline |\n| euler_source_terms/ranks=48 | 1.4698394393025663e-07 | 1.4458919709962846e-07 | s | 1.017 | ok |\n| euler_source_terms/ranks=8 | 1.4884177360835037e-07 | 1.4854783662210298e-07 | s | 1.002 | ok |\n| euler_source_terms/ranks=96 | 1.3338416856001565e-07 | 1.3639264468513014e-07 | s | 0.978 | ok |\n\nBaseline commit 36f0a31cab9bc5e3ded5f100e42dee4c730629c7.\n\nMeasured commit d1353601b6d38d47f4d9ce67f48020f2ae644400, benchmark result success.\n\nWarning threshold 130%, failure threshold 200%.\n",
+    "warnings": 0
   }
 }
