@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796492229786,
+  "lastUpdate": 1796737165165,
   "repoUrl": "https://github.com/pc2/Trixi.jl",
   "entries": {
     "MPI 1.10 PID": [
@@ -93,6 +93,58 @@ window.BENCHMARK_DATA = {
           {
             "name": "euler_source_terms/ranks=96",
             "value": 1.3477495823763871e-7,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "committer": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "id": "d1353601b6d38d47f4d9ce67f48020f2ae644400",
+          "message": "remove verbose flag from GPU benchmark elixirs",
+          "timestamp": "2026-12-07T22:18:33Z",
+          "url": "https://github.com/pc2/Trixi.jl/commit/d1353601b6d38d47f4d9ce67f48020f2ae644400"
+        },
+        "date": 1796737165154,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "euler_source_terms/ranks=192",
+            "value": 9.024845366574201e-8,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=24",
+            "value": 1.5209075822357096e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=384",
+            "value": 1.3507451657837543e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=48",
+            "value": 1.4591289606405206e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=8",
+            "value": 1.489862742506613e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=96",
+            "value": 1.3491278668630395e-7,
             "unit": "s"
           }
         ]
