@@ -58,5 +58,10 @@
     "verdict": "success",
     "summary": "Benchmark suite Threads 1.13 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/threads=1 | 5.649759888331095e-08 | 5.67167160352071e-08 | s | 0.996 | ok |\n| euler_source_terms/threads=192 | 3.3095839788439155e-07 | 3.3140632435081975e-07 | s | 0.999 | ok |\n| euler_source_terms/threads=24 | 2.3379980999022803e-07 | 2.352141779030583e-07 | s | 0.994 | ok |\n| euler_source_terms/threads=48 | 2.1853346375586004e-07 | 2.1886217446059882e-07 | s | 0.998 | ok |\n| euler_source_terms/threads=8 | 2.0378781532227522e-07 | 2.025131625258078e-07 | s | 1.006 | ok |\n| euler_source_terms/threads=96 | 2.53930159854454e-07 | 2.5414702538505826e-07 | s | 0.999 | ok |\n\nBaseline commit 36f0a31cab9bc5e3ded5f100e42dee4c730629c7.\n\nMeasured commit d1353601b6d38d47f4d9ce67f48020f2ae644400, benchmark result success.\n\nWarning threshold 130%, failure threshold 200%.\n",
     "warnings": 0
+  },
+  "10376/168560/GPU 1.10 PID": {
+    "verdict": "success",
+    "summary": "Benchmark suite GPU 1.10 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| taylor_green_vortex/gpus=1 | 7.754011101652995e-10 | unavailable | s | unavailable | no baseline |\n| taylor_green_vortex/gpus=2 | 9.120590414180819e-10 | unavailable | s | unavailable | no baseline |\n\nBaseline commit none, initial measurement.\n\nMeasured commit 6a634ca2fce09029b2edb323518abbbdc13f7b63, benchmark result success.\n\nWarning threshold 120%, failure threshold 200%.\n",
+    "warnings": 0
   }
 }
