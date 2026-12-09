@@ -78,5 +78,10 @@
     "verdict": "success",
     "summary": "Benchmark suite MPI 1.13 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/ranks=192 | 9.239316113754653e-08 | 8.671915292622876e-08 | s | 1.065 | ok |\n| euler_source_terms/ranks=24 | 1.5398267842384915e-07 | 1.536318602619221e-07 | s | 1.002 | ok |\n| euler_source_terms/ranks=384 | 1.5195536527282692e-07 | 9.11693633030845e-08 | s | 1.667 | warning |\n| euler_source_terms/ranks=48 | 1.4560086774167057e-07 | 1.4698394393025663e-07 | s | 0.991 | ok |\n| euler_source_terms/ranks=8 | 1.4814245244424173e-07 | 1.4884177360835037e-07 | s | 0.995 | ok |\n| euler_source_terms/ranks=96 | 1.3598047673228509e-07 | 1.3338416856001565e-07 | s | 1.019 | ok |\n\nBaseline commit d1353601b6d38d47f4d9ce67f48020f2ae644400.\n\nMeasured commit 6a634ca2fce09029b2edb323518abbbdc13f7b63, benchmark result success with 1 warning.\n\nWarning threshold 130%, failure threshold 200%.\n",
     "warnings": 1
+  },
+  "10376/168560/Threads 1.10 PID": {
+    "verdict": "success",
+    "summary": "Benchmark suite Threads 1.10 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/threads=1 | 5.0676561915079756e-08 | 5.1735206979115803e-08 | s | 0.980 | ok |\n| euler_source_terms/threads=192 | 3.295314587489295e-07 | 3.2431957621361174e-07 | s | 1.016 | ok |\n| euler_source_terms/threads=24 | 1.537038193545827e-07 | 1.5368064640134806e-07 | s | 1.000 | ok |\n| euler_source_terms/threads=48 | 1.625179649840433e-07 | 1.610418977461396e-07 | s | 1.009 | ok |\n| euler_source_terms/threads=8 | 1.4589820127712463e-07 | 1.4579337630384552e-07 | s | 1.001 | ok |\n| euler_source_terms/threads=96 | 2.1015086119213787e-07 | 2.0976642604765755e-07 | s | 1.002 | ok |\n\nBaseline commit d1353601b6d38d47f4d9ce67f48020f2ae644400.\n\nMeasured commit 6a634ca2fce09029b2edb323518abbbdc13f7b63, benchmark result success.\n\nWarning threshold 130%, failure threshold 200%.\n",
+    "warnings": 0
   }
 }
