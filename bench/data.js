@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796737224949,
+  "lastUpdate": 1796813952569,
   "repoUrl": "https://github.com/pc2/Trixi.jl",
   "entries": {
     "MPI 1.10 PID": [
@@ -609,6 +609,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "euler_source_terms/threads=96",
             "value": 2.53930159854454e-7,
+            "unit": "s"
+          }
+        ]
+      }
+    ],
+    "GPU 1.10 PID": [
+      {
+        "commit": {
+          "author": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "committer": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "id": "6a634ca2fce09029b2edb323518abbbdc13f7b63",
+          "message": "start GPU runs with one thread",
+          "timestamp": "2026-12-09T08:16:09Z",
+          "url": "https://github.com/pc2/Trixi.jl/commit/6a634ca2fce09029b2edb323518abbbdc13f7b63"
+        },
+        "date": 1796813952560,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "taylor_green_vortex/gpus=1",
+            "value": 7.754011101652995e-10,
+            "unit": "s"
+          },
+          {
+            "name": "taylor_green_vortex/gpus=2",
+            "value": 9.120590414180819e-10,
             "unit": "s"
           }
         ]
