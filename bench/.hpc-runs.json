@@ -63,5 +63,10 @@
     "verdict": "success",
     "summary": "Benchmark suite GPU 1.10 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| taylor_green_vortex/gpus=1 | 7.754011101652995e-10 | unavailable | s | unavailable | no baseline |\n| taylor_green_vortex/gpus=2 | 9.120590414180819e-10 | unavailable | s | unavailable | no baseline |\n\nBaseline commit none, initial measurement.\n\nMeasured commit 6a634ca2fce09029b2edb323518abbbdc13f7b63, benchmark result success.\n\nWarning threshold 120%, failure threshold 200%.\n",
     "warnings": 0
+  },
+  "10376/168560/GPU 1.13 PID": {
+    "verdict": "success",
+    "summary": "Benchmark suite GPU 1.13 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| taylor_green_vortex/gpus=1 | 7.742472819422663e-10 | unavailable | s | unavailable | no baseline |\n| taylor_green_vortex/gpus=2 | 9.072123651451834e-10 | unavailable | s | unavailable | no baseline |\n\nBaseline commit none, initial measurement.\n\nMeasured commit 6a634ca2fce09029b2edb323518abbbdc13f7b63, benchmark result success.\n\nWarning threshold 120%, failure threshold 200%.\n",
+    "warnings": 0
   }
 }
