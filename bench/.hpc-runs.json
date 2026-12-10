@@ -88,5 +88,10 @@
     "verdict": "success",
     "summary": "Benchmark suite Threads 1.13 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/threads=1 | 5.714353164037068e-08 | 5.649759888331095e-08 | s | 1.011 | ok |\n| euler_source_terms/threads=192 | 3.300203350904953e-07 | 3.3095839788439155e-07 | s | 0.997 | ok |\n| euler_source_terms/threads=24 | 2.3288099351887913e-07 | 2.3379980999022803e-07 | s | 0.996 | ok |\n| euler_source_terms/threads=48 | 2.1806854718940664e-07 | 2.1853346375586004e-07 | s | 0.998 | ok |\n| euler_source_terms/threads=8 | 2.039145533764456e-07 | 2.0378781532227522e-07 | s | 1.001 | ok |\n| euler_source_terms/threads=96 | 2.549028748115266e-07 | 2.53930159854454e-07 | s | 1.004 | ok |\n\nBaseline commit d1353601b6d38d47f4d9ce67f48020f2ae644400.\n\nMeasured commit 6a634ca2fce09029b2edb323518abbbdc13f7b63, benchmark result success.\n\nWarning threshold 130%, failure threshold 200%.\n",
     "warnings": 0
+  },
+  "10376/168729/Threads 1.10 PID": {
+    "verdict": "success",
+    "summary": "Benchmark suite Threads 1.10 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/threads=1 | 5.3118569882710775e-08 | 5.0676561915079756e-08 | s | 1.048 | ok |\n| euler_source_terms/threads=192 | 3.203253877821674e-07 | 3.295314587489295e-07 | s | 0.972 | ok |\n| euler_source_terms/threads=24 | 1.556837270691874e-07 | 1.537038193545827e-07 | s | 1.013 | ok |\n| euler_source_terms/threads=48 | 1.6347648623191706e-07 | 1.625179649840433e-07 | s | 1.006 | ok |\n| euler_source_terms/threads=8 | 1.4654815632377083e-07 | 1.4589820127712463e-07 | s | 1.004 | ok |\n| euler_source_terms/threads=96 | 2.1024054351309613e-07 | 2.1015086119213787e-07 | s | 1.000 | ok |\n\nBaseline commit 6a634ca2fce09029b2edb323518abbbdc13f7b63.\n\nMeasured commit 1f211b735cd0eec9b07152fb847aa146c0d1531c, benchmark result success.\n\nWarning threshold 130%, failure threshold 200%.\n",
+    "warnings": 0
   }
 }
