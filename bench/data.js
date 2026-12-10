@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796901226774,
+  "lastUpdate": 1796901245580,
   "repoUrl": "https://github.com/pc2/Trixi.jl",
   "entries": {
     "MPI 1.10 PID": [
@@ -869,6 +869,58 @@ window.BENCHMARK_DATA = {
           {
             "name": "euler_source_terms/threads=96",
             "value": 2.549028748115266e-7,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "committer": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "id": "1f211b735cd0eec9b07152fb847aa146c0d1531c",
+          "message": "no interactive thread for the threading benchmarks with julia 1.13",
+          "timestamp": "2026-12-10T09:31:06Z",
+          "url": "https://github.com/pc2/Trixi.jl/commit/1f211b735cd0eec9b07152fb847aa146c0d1531c"
+        },
+        "date": 1796901245569,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "euler_source_terms/threads=1",
+            "value": 5.791166241327921e-8,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=192",
+            "value": 3.251252835707368e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=24",
+            "value": 1.531315346620724e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=48",
+            "value": 1.645813836327743e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=8",
+            "value": 1.458200388390248e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=96",
+            "value": 2.0706815388931123e-7,
             "unit": "s"
           }
         ]
