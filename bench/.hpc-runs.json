@@ -98,5 +98,10 @@
     "verdict": "success",
     "summary": "Benchmark suite Threads 1.13 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/threads=1 | 5.791166241327921e-08 | 5.714353164037068e-08 | s | 1.013 | ok |\n| euler_source_terms/threads=192 | 3.251252835707368e-07 | 3.300203350904953e-07 | s | 0.985 | ok |\n| euler_source_terms/threads=24 | 1.531315346620724e-07 | 2.3288099351887913e-07 | s | 0.658 | ok |\n| euler_source_terms/threads=48 | 1.645813836327743e-07 | 2.1806854718940664e-07 | s | 0.755 | ok |\n| euler_source_terms/threads=8 | 1.458200388390248e-07 | 2.039145533764456e-07 | s | 0.715 | ok |\n| euler_source_terms/threads=96 | 2.0706815388931123e-07 | 2.549028748115266e-07 | s | 0.812 | ok |\n\nBaseline commit 6a634ca2fce09029b2edb323518abbbdc13f7b63.\n\nMeasured commit 1f211b735cd0eec9b07152fb847aa146c0d1531c, benchmark result success.\n\nWarning threshold 130%, failure threshold 200%.\n",
     "warnings": 0
+  },
+  "10376/168953/MPI 1.10 PID": {
+    "verdict": "success",
+    "summary": "Benchmark suite MPI 1.10 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/ranks=192 | 9.577980584778408e-08 | 1.0727138745783817e-07 | s | 0.893 | ok |\n| euler_source_terms/ranks=24 | 1.5302454950716102e-07 | 1.5247795068128303e-07 | s | 1.004 | ok |\n| euler_source_terms/ranks=384 | 1.5194041763149176e-07 | 1.1450868959959005e-07 | s | 1.327 | warning |\n| euler_source_terms/ranks=48 | 1.4460297150692697e-07 | 1.4684875740140792e-07 | s | 0.985 | ok |\n| euler_source_terms/ranks=8 | 1.4921845409363273e-07 | 1.5078653879240743e-07 | s | 0.990 | ok |\n| euler_source_terms/ranks=96 | 1.352411576261738e-07 | 1.3504149109681966e-07 | s | 1.001 | ok |\n\nBaseline commit 6a634ca2fce09029b2edb323518abbbdc13f7b63.\n\nMeasured commit 220262341e0beafb53adc9281ad748463c14610d, benchmark result success with 1 warning.\n\nWarning threshold 130%, failure threshold 200%.\n",
+    "warnings": 1
   }
 }
