@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797075639810,
+  "lastUpdate": 1797075658684,
   "repoUrl": "https://github.com/pc2/Trixi.jl",
   "entries": {
     "MPI 1.10 PID": [
@@ -558,6 +558,58 @@ window.BENCHMARK_DATA = {
           {
             "name": "euler_source_terms/ranks=96",
             "value": 1.3329641630191368e-7,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "committer": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "id": "220262341e0beafb53adc9281ad748463c14610d",
+          "message": "increase tspan, so that maxiters is reached",
+          "timestamp": "2026-12-11T11:00:57Z",
+          "url": "https://github.com/pc2/Trixi.jl/commit/220262341e0beafb53adc9281ad748463c14610d"
+        },
+        "date": 1797075658675,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "euler_source_terms/ranks=192",
+            "value": 1.0668802661156663e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=24",
+            "value": 1.546635156457169e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=384",
+            "value": 1.950578304300086e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=48",
+            "value": 1.4496396403405938e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=8",
+            "value": 1.4921650383416123e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/ranks=96",
+            "value": 1.3507275770951559e-7,
             "unit": "s"
           }
         ]
