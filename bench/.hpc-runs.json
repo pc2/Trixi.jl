@@ -123,5 +123,10 @@
     "verdict": "success",
     "summary": "Benchmark suite MPI 1.10 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/ranks=192 | 9.958010337578671e-08 | 1.0727138745783817e-07 | s | 0.928 | ok |\n| euler_source_terms/ranks=24 | 1.525693339773631e-07 | 1.5247795068128303e-07 | s | 1.001 | ok |\n| euler_source_terms/ranks=384 | 1.6151202123121275e-07 | 1.1450868959959005e-07 | s | 1.410 | warning |\n| euler_source_terms/ranks=48 | 1.4634186502230372e-07 | 1.4684875740140792e-07 | s | 0.997 | ok |\n| euler_source_terms/ranks=8 | 1.4857909231110823e-07 | 1.5078653879240743e-07 | s | 0.985 | ok |\n| euler_source_terms/ranks=96 | 1.3796801096167549e-07 | 1.3504149109681966e-07 | s | 1.022 | ok |\n\nBaseline commit 6a634ca2fce09029b2edb323518abbbdc13f7b63.\n\nMeasured commit 220262341e0beafb53adc9281ad748463c14610d, benchmark result success with 1 warning.\n\nWarning threshold 130%, failure threshold 200%.\n",
     "warnings": 1
+  },
+  "10376/168925/MPI 1.13 PID": {
+    "verdict": "success",
+    "summary": "Benchmark suite MPI 1.13 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/ranks=192 | 1.0668802661156663e-07 | 9.239316113754653e-08 | s | 1.155 | ok |\n| euler_source_terms/ranks=24 | 1.546635156457169e-07 | 1.5398267842384915e-07 | s | 1.004 | ok |\n| euler_source_terms/ranks=384 | 1.950578304300086e-07 | 1.5195536527282692e-07 | s | 1.284 | ok |\n| euler_source_terms/ranks=48 | 1.4496396403405938e-07 | 1.4560086774167057e-07 | s | 0.996 | ok |\n| euler_source_terms/ranks=8 | 1.4921650383416123e-07 | 1.4814245244424173e-07 | s | 1.007 | ok |\n| euler_source_terms/ranks=96 | 1.3507275770951559e-07 | 1.3598047673228509e-07 | s | 0.993 | ok |\n\nBaseline commit 6a634ca2fce09029b2edb323518abbbdc13f7b63.\n\nMeasured commit 220262341e0beafb53adc9281ad748463c14610d, benchmark result success.\n\nWarning threshold 130%, failure threshold 200%.\n",
+    "warnings": 0
   }
 }
