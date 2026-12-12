@@ -118,5 +118,10 @@
     "verdict": "success",
     "summary": "Benchmark suite Threads 1.13 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/threads=1 | 5.658490245183309e-08 | 5.791166241327921e-08 | s | 0.977 | ok |\n| euler_source_terms/threads=192 | 3.220583302494448e-07 | 3.251252835707368e-07 | s | 0.991 | ok |\n| euler_source_terms/threads=24 | 1.524073241052055e-07 | 1.531315346620724e-07 | s | 0.995 | ok |\n| euler_source_terms/threads=48 | 1.6234620727976733e-07 | 1.645813836327743e-07 | s | 0.986 | ok |\n| euler_source_terms/threads=8 | 1.454995946148249e-07 | 1.458200388390248e-07 | s | 0.998 | ok |\n| euler_source_terms/threads=96 | 2.0659076465122086e-07 | 2.0706815388931123e-07 | s | 0.998 | ok |\n\nBaseline commit 1f211b735cd0eec9b07152fb847aa146c0d1531c.\n\nMeasured commit 220262341e0beafb53adc9281ad748463c14610d, benchmark result success.\n\nWarning threshold 130%, failure threshold 200%.\n",
     "warnings": 0
+  },
+  "10376/168925/MPI 1.10 PID": {
+    "verdict": "success",
+    "summary": "Benchmark suite MPI 1.10 PID.\n\n| Measurement | Current | Baseline | Unit | Ratio | Status |\n| --- | --- | --- | --- | --- | --- |\n| euler_source_terms/ranks=192 | 9.958010337578671e-08 | 1.0727138745783817e-07 | s | 0.928 | ok |\n| euler_source_terms/ranks=24 | 1.525693339773631e-07 | 1.5247795068128303e-07 | s | 1.001 | ok |\n| euler_source_terms/ranks=384 | 1.6151202123121275e-07 | 1.1450868959959005e-07 | s | 1.410 | warning |\n| euler_source_terms/ranks=48 | 1.4634186502230372e-07 | 1.4684875740140792e-07 | s | 0.997 | ok |\n| euler_source_terms/ranks=8 | 1.4857909231110823e-07 | 1.5078653879240743e-07 | s | 0.985 | ok |\n| euler_source_terms/ranks=96 | 1.3796801096167549e-07 | 1.3504149109681966e-07 | s | 1.022 | ok |\n\nBaseline commit 6a634ca2fce09029b2edb323518abbbdc13f7b63.\n\nMeasured commit 220262341e0beafb53adc9281ad748463c14610d, benchmark result success with 1 warning.\n\nWarning threshold 130%, failure threshold 200%.\n",
+    "warnings": 1
   }
 }
