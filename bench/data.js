@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797639173349,
+  "lastUpdate": 1797639195490,
   "repoUrl": "https://github.com/pc2/Trixi.jl",
   "entries": {
     "MPI 1.10 PID": [
@@ -1701,6 +1701,58 @@ window.BENCHMARK_DATA = {
           {
             "name": "euler_source_terms/threads=96",
             "value": 2.0879552416276464e-7,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "committer": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "id": "3ce45da2fa56400525d07431499a22ae4718d519",
+          "message": "update hpc-cb-workflow",
+          "timestamp": "2026-12-15T15:20:11Z",
+          "url": "https://github.com/pc2/Trixi.jl/commit/3ce45da2fa56400525d07431499a22ae4718d519"
+        },
+        "date": 1797639195475,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "euler_source_terms/threads=1",
+            "value": 5.768232202529908e-8,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=192",
+            "value": 3.26141087859541e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=24",
+            "value": 1.516355873585992e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=48",
+            "value": 1.6089131601624568e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=8",
+            "value": 1.4564611050463098e-7,
+            "unit": "s"
+          },
+          {
+            "name": "euler_source_terms/threads=96",
+            "value": 2.0496858702619222e-7,
             "unit": "s"
           }
         ]
