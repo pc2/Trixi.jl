@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797639086466,
+  "lastUpdate": 1797639109330,
   "repoUrl": "https://github.com/pc2/Trixi.jl",
   "entries": {
     "MPI 1.10 PID": [
@@ -1645,6 +1645,38 @@ window.BENCHMARK_DATA = {
           {
             "name": "taylor_green_vortex/gpus=2",
             "value": 9.072123651451834e-10,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "committer": {
+            "name": "Gerrit Pape",
+            "username": "papeg",
+            "email": "gerrit.pape@uni-paderborn.de"
+          },
+          "id": "3ce45da2fa56400525d07431499a22ae4718d519",
+          "message": "update hpc-cb-workflow",
+          "timestamp": "2026-12-15T15:20:11Z",
+          "url": "https://github.com/pc2/Trixi.jl/commit/3ce45da2fa56400525d07431499a22ae4718d519"
+        },
+        "date": 1797639109315,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "taylor_green_vortex/gpus=1",
+            "value": 7.730679151520453e-10,
+            "unit": "s"
+          },
+          {
+            "name": "taylor_green_vortex/gpus=2",
+            "value": 9.173787898774788e-10,
             "unit": "s"
           }
         ]
